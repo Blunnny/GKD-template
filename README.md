@@ -167,3 +167,12 @@ type GkdConfig = {
 
 订阅链接：
 https://raw.githubusercontent.com/Blunnny/GKD-template/main/dist/gkd.json5
+
+
+更新构建：
+打开 https://github.com/Blunnny/GKD-template/actions/workflows/build_release.yml
+点击右侧的 Run workflow，选择 main 分支后运行。
+
+更新构建后需先执行
+git pull --rebase origin main
+之后再push提交
