@@ -164,3 +164,6 @@ type GkdConfig = {
 如果不想写配置文件, 也可以将这个参数直接传递给 `@gkd-kit/tools` 的 `updateDist` 函数
 
 手动传递参数的时候, 你必须显式将路径(非文件名)参数传递给 [./.github/workflows/build_release.yml](./.github/workflows/build_release.yml) 下的 `updatePkgVersion` 和 `stdoutGkdVersion` 函数
+
+订阅链接：
+https://raw.githubusercontent.com/Blunnny/GKD-template/main/dist/gkd.json5
