@@ -14,6 +14,10 @@ export default defineGkdApp({
           matches: '[text*="跳过"]',
         },
         {
+          name: '通用跳过描述',
+          matches: '[desc*="跳过"]',
+        },
+        {
           name: '开屏广告相关文案',
           matches: '[text*="跳过广告"]',
         },
