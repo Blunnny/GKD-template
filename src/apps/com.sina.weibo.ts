@@ -23,8 +23,11 @@ export default defineGkdApp({
         {
           key: 0,
           name: '点击卡片右上角叉号',
-          // 推荐插入卡片左侧可点区域更窄（含 +关注），以此区分普通卡片的 ∨ 按钮
-          matches: '@[vid="mblogHeadtitle"] > [clickable=true][right<950]',
+          // 推荐插入卡（含 +关注 + 叉号）：左侧可点区 width≈859
+          // 普通卡 ∨ 按钮：左侧可点区 width≈940~1037，需排除
+          // 同时排除不可见/零宽节点，避免误点到顶栏橘色加号
+          matches:
+            '@[vid="mblogHeadtitle"][visibleToUser=true][width>100][height<220] > [clickable=true][width<900]',
           action: 'clickCenter',
           position: {
             left: 'width - 70',
@@ -35,7 +38,7 @@ export default defineGkdApp({
           key: 1,
           preKeys: [0],
           name: '选择对此内容不感兴趣',
-          matches: '[text="对此内容不感兴趣"]',
+          matches: '[text="对此内容不感兴趣"][visibleToUser=true]',
         },
       ],
     },
