@@ -16,11 +16,13 @@ export default defineGkdApp({
         {
           key: 0,
           name: '点击广告下拉框',
-          // 广告账号昵称通常不可点击；「广告」文案不在无障碍树中，需按昵称右侧位置点击
-          matches: '[vid="kbq"][clickable=false][visibleToUser=true]',
+          // 广告头像 desc 为「xxx的头像」，普通好友多为「头像」
+          // 「广告」不在控件树中，需点到卡片右上角（短昵称时不能用 width+N）
+          matches: '[vid="od"][desc$="的头像"][visibleToUser=true]',
           action: 'clickCenter',
           position: {
-            left: 'width + 130',
+            // 换算后约在屏幕 x=1050（1200 宽设备），对准右上角「广告」下拉
+            left: '1200 - left - 150',
             top: 'height / 2',
           },
         },
