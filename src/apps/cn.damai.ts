@@ -10,6 +10,10 @@ export default defineGkdApp({
       desc: '尝试点击右上角跳过按钮',
       rules: [
         {
+          name: '开屏跳过按钮',
+          matches: '[vid="homepage_advert_pb"]',
+        },
+        {
           name: '通用跳过文案',
           matches: '[text*="跳过"]',
         },
