@@ -12,6 +12,7 @@ export default defineGkdApp({
         {
           name: '开屏跳过按钮',
           matches: '[vid="homepage_advert_pb"]',
+          action: 'clickCenter',
         },
         {
           name: '通用跳过文案',
